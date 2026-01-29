@@ -72,7 +72,7 @@ export default function Hero() {
           {/* Heading */}
           <motion.h1
             variants={item}
-            className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl sm:text-5xl lg:text-6xl xl:text-7xl"
+            className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl"
           >
             {heroContent.title}
           </motion.h1>
@@ -80,7 +80,7 @@ export default function Hero() {
           {/* Description */}
           <motion.p
             variants={item}
-            className="mt-4 max-w-2xl text-base text-white/80 sm:mt-6 sm:text-lg sm:text-xl leading-relaxed"
+            className="mt-4 max-w-2xl text-base text-white/80 sm:mt-6 sm:text-lg md:text-xl leading-relaxed"
           >
             {heroContent.subtitle}
           </motion.p>
