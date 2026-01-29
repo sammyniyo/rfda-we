@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Vertical scrollbar – green track and thumb */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #1e6f43 #e5e7eb;
+}
+
+body {
+  @apply bg-rfda-light text-rfda-dark font-sans antialiased;
+}
+
+/* WebKit (Chrome, Safari, Edge) scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e6f43;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0f3d2a;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .touch-manipulation {
+    touch-action: manipulation;
+  }
+}
